@@ -13,7 +13,7 @@ body {
     /* background-color:red; */
      position: fixed; 
     /* position: sticky; */
-    margin: 10px 10px 10px 10px;
+    margin: 10px 10px 100px 10px;
     padding: 5px 5px 15px 5px;
     display:flex;
     justify-content: space-between;
@@ -87,11 +87,13 @@ body {
 } */
 
 .gambar-profil img {
- background-color:F9FBFB;
- width: 110;
+ background-color:#F9FBFB ;
+ padding-left:1 px;
+ width: 11;
 height: 600px;
 object-fit: cover;
  object-position: center;
+ border-radius:50px;
   
 }
 
@@ -208,7 +210,7 @@ margin-left:250px
 /* ukuran hp */
 
 
-@media (max-width: 600px) { 
+@media (max-width: 768px) { 
 
   body {
      overflow-x: hidden;
@@ -308,6 +310,7 @@ width: 115px;
 height: 200px;
 margin-top:25px;
 margin-right:20px;
+border-radius:25px;
 /* object-fit: cover;
 object-position: center; */
   
@@ -348,7 +351,7 @@ margin-left:25px
 /* project */
 .judul-project{
     /* background-color: red; */
-    margin: 70px 0px 10px 80px;
+    margin: 70px 0px 10px 110px;
     margin-top:40px;
     padding-left:30px;
     height:20px;
@@ -359,14 +362,15 @@ margin-left:25px
 
 .my-project {
     /* background-color: #f7f7f7; */
-    display:flex;
-    margin-left: 40px ;
+    /* display:flex; */
+    /* margin-left: 40px ; */
+
 }
 
 .persentasi-project{
     /* background-color:green; */
     font-size:15px;
-    margin-left:10px;
+    margin-left:5px;
     margin-top:5px;
     padding:10px;
     height:50px;
